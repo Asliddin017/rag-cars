@@ -1,0 +1,19 @@
+# API keylar (hech qachon GitHub ga chiqmasin!)
+.env
+
+# Virtual environment
+.venv/
+venv/
+
+# ChromaDB (katta fayl, kerak emas)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Claude
+.claude/
